@@ -1,0 +1,244 @@
+/* =============================================
+   CSS Variables (from Figma design tokens)
+   ============================================= */
+:root {
+  --inset-padding-none: 0;
+  --layout-margin-right-base: 20px;
+  --layout-margin-left-base: 20px;
+  --inset-gap-md: 16px;
+  --inset-gap-sm: 12px;
+  --inset-gap-xs: 8px;
+  --component-button-height-lg: 48px;
+  --component-button-padding-y-lg: 12px;
+  --component-button-padding-x-lg: 20px;
+  --component-card-stack-gap-md: 10px;
+  --corner-radius-full: 9999px;
+  --corner-radius-none: 0;
+  --border-thickness-md: 2px;
+  --surface-action-primary: #2760F0;
+  --surface-action-secondary: #FFF;
+  --text-inverse: #FFF;
+  --size-07: 28px;
+  --label-font-family: -apple-system, Roboto, Helvetica, sans-serif;
+  --label-label-08: 18px;
+  --label-letter-spacing: 0.3px;
+  --MOA-App-Spec-Gap-MOA-Vert-Gap-100: 8px;
+}
+
+/* =============================================
+   Reset & Base
+   ============================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--label-font-family);
+  background: #F5F6FA;
+  color: #111;
+  min-height: 100vh;
+}
+
+/* =============================================
+   Showcase Page Layout
+   ============================================= */
+.page-header {
+  padding: 40px 24px 24px;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #666;
+}
+
+.variants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  padding: 0 24px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.variant-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.variant-label {
+  padding: 14px 20px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #888;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+/* =============================================
+   ActionFooter Component
+   ============================================= */
+.action-footer {
+  background: #fff;
+  width: 100%;
+}
+
+.action-footer--shadow {
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.10);
+}
+
+/* Container */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 var(--layout-margin-left-base);
+  gap: var(--inset-gap-md);
+  width: 100%;
+}
+
+.footer-container--double {
+  gap: var(--MOA-App-Spec-Gap-MOA-Vert-Gap-100);
+}
+
+.footer-container--single-close {
+  gap: var(--component-card-stack-gap-md);
+}
+
+/* Content */
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px var(--inset-gap-sm);
+  gap: var(--inset-gap-md);
+  width: 100%;
+}
+
+.footer-content--close-only {
+  gap: var(--inset-gap-sm);
+}
+
+.footer-content--single-close {
+  gap: var(--MOA-App-Spec-Gap-MOA-Vert-Gap-100);
+  padding: 16px var(--inset-gap-sm) 12px;
+}
+
+/* Action row */
+.footer-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.footer-action--close {
+  align-items: center;
+}
+
+/* =============================================
+   Buttons
+   ============================================= */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: var(--component-button-height-lg);
+  min-height: var(--component-button-height-lg);
+  padding: var(--component-button-padding-y-lg) var(--component-button-padding-x-lg);
+  border-radius: var(--corner-radius-full);
+  font-family: var(--label-font-family);
+  font-size: var(--label-label-08);
+  font-weight: 590;
+  line-height: 125%;
+  letter-spacing: var(--label-letter-spacing);
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn:active {
+  opacity: 0.85;
+}
+
+/* Primary button */
+.btn-primary {
+  background: var(--surface-action-primary);
+  color: var(--text-inverse);
+}
+
+.btn-primary:hover {
+  background: #1f4fd4;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background: var(--surface-action-secondary);
+  color: var(--surface-action-primary);
+  border: var(--border-thickness-md) solid var(--surface-action-primary);
+}
+
+.btn-secondary:hover {
+  background: #EEF3FF;
+}
+
+/* Close (X) icon button */
+.btn-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 44px;
+  padding: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-radius: var(--corner-radius-none);
+  transition: opacity 0.15s ease;
+}
+
+.btn-close:hover {
+  opacity: 0.7;
+}
+
+.btn-close:active {
+  opacity: 0.5;
+}
+
+.btn-close svg {
+  width: var(--size-07);
+  height: var(--size-07);
+  flex-shrink: 0;
+}
+
+/* =============================================
+   Responsive
+   ============================================= */
+@media (max-width: 600px) {
+  .page-header {
+    padding: 28px 16px 18px;
+  }
+
+  .variants-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 0 16px 32px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+}

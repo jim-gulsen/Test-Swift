@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ActionFooter Component</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="page-header">
+    <h1 class="page-title">ActionFooter</h1>
+    <p class="page-subtitle">Component variants showcase</p>
+  </header>
+
+  <main class="variants-grid">
+
+    <!-- Single, no shadow -->
+    <section class="variant-card">
+      <p class="variant-label">single · no shadow</p>
+      <div class="action-footer">
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single, with shadow -->
+    <section class="variant-card">
+      <p class="variant-label">single · shadow</p>
+      <div class="action-footer action-footer--shadow">
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double, no shadow -->
+    <section class="variant-card">
+      <p class="variant-label">double · no shadow</p>
+      <div class="action-footer">
+        <div class="footer-container footer-container--double">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action">
+              <button class="btn btn-secondary">Go Back</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double, with shadow -->
+    <section class="variant-card">
+      <p class="variant-label">double · shadow</p>
+      <div class="action-footer action-footer--shadow">
+        <div class="footer-container footer-container--double">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action">
+              <button class="btn btn-secondary">Go Back</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double + Close, no shadow -->
+    <section class="variant-card">
+      <p class="variant-label">double-close · no shadow</p>
+      <div class="action-footer">
+        <div class="footer-container footer-container--double">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action">
+              <button class="btn btn-secondary">Go Back</button>
+            </div>
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8036 20.9464C23.0502 21.1929 23.1887 21.5273 23.1887 21.876C23.1887 22.2247 23.0502 22.5592 22.8036 22.8057C22.557 23.0523 22.2226 23.1908 21.8739 23.1908C21.5252 23.1908 21.1908 23.0523 20.9442 22.8057L14 15.8593L7.05361 22.8035C6.80704 23.0501 6.47262 23.1886 6.12392 23.1886C5.77522 23.1886 5.4408 23.0501 5.19423 22.8035C4.94766 22.557 4.80914 22.2226 4.80914 21.8739C4.80914 21.5252 4.94766 21.1907 5.19423 20.9442L12.1406 13.9999L5.19642 7.05354C4.94985 6.80697 4.81133 6.47255 4.81133 6.12385C4.81133 5.77515 4.94985 5.44073 5.19642 5.19417C5.44299 4.9476 5.77741 4.80908 6.12611 4.80908C6.47481 4.80908 6.80923 4.9476 7.05579 5.19417L14 12.1406L20.9464 5.19307C21.193 4.9465 21.5274 4.80798 21.8761 4.80798C22.2248 4.80798 22.5592 4.9465 22.8058 5.19307C23.0524 5.43964 23.1909 5.77406 23.1909 6.12276C23.1909 6.47146 23.0524 6.80588 22.8058 7.05245L15.8594 13.9999L22.8036 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double + Close, with shadow -->
+    <section class="variant-card">
+      <p class="variant-label">double-close · shadow</p>
+      <div class="action-footer action-footer--shadow">
+        <div class="footer-container footer-container--double">
+          <div class="footer-content">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action">
+              <button class="btn btn-secondary">Go Back</button>
+            </div>
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8035 20.9464C23.0501 21.1929 23.1886 21.5273 23.1886 21.876C23.1886 22.2247 23.0501 22.5592 22.8035 22.8057C22.557 23.0523 22.2226 23.1908 21.8739 23.1908C21.5252 23.1908 21.1907 23.0523 20.9442 22.8057L14 15.8593L7.05355 22.8035C6.80698 23.0501 6.47256 23.1886 6.12386 23.1886C5.77516 23.1886 5.44074 23.0501 5.19417 22.8035C4.9476 22.557 4.80908 22.2226 4.80908 21.8739C4.80908 21.5252 4.9476 21.1907 5.19417 20.9442L12.1406 13.9999L5.19636 7.05354C4.94979 6.80697 4.81127 6.47255 4.81127 6.12385C4.81127 5.77515 4.94979 5.44073 5.19636 5.19417C5.44293 4.9476 5.77735 4.80908 6.12605 4.80908C6.47475 4.80908 6.80917 4.9476 7.05573 5.19417L14 12.1406L20.9464 5.19307C21.1929 4.9465 21.5273 4.80798 21.876 4.80798C22.2247 4.80798 22.5592 4.9465 22.8057 5.19307C23.0524 5.43964 23.1908 5.77406 23.1908 6.12276C23.1908 6.47146 23.0524 6.80588 22.8057 7.05245L15.8593 13.9999L22.8035 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Close only, no shadow -->
+    <section class="variant-card">
+      <p class="variant-label">close · no shadow</p>
+      <div class="action-footer">
+        <div class="footer-container">
+          <div class="footer-content footer-content--close-only">
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8036 20.9464C23.0502 21.193 23.1887 21.5274 23.1887 21.8761C23.1887 22.2248 23.0502 22.5592 22.8036 22.8058C22.557 23.0524 22.2226 23.1909 21.8739 23.1909C21.5252 23.1909 21.1908 23.0524 20.9442 22.8058L14 15.8594L7.05361 22.8036C6.80704 23.0502 6.47262 23.1887 6.12392 23.1887C5.77522 23.1887 5.4408 23.0502 5.19423 22.8036C4.94766 22.557 4.80914 22.2226 4.80914 21.8739C4.80914 21.5252 4.94766 21.1908 5.19423 20.9442L12.1406 14L5.19642 7.0536C4.94985 6.80703 4.81133 6.47262 4.81133 6.12391C4.81133 5.77521 4.94985 5.4408 5.19642 5.19423C5.44299 4.94766 5.77741 4.80914 6.12611 4.80914C6.47481 4.80914 6.80923 4.94766 7.05579 5.19423L14 12.1406L20.9464 5.19313C21.193 4.94656 21.5274 4.80804 21.8761 4.80804C22.2248 4.80804 22.5592 4.94656 22.8058 5.19313C23.0524 5.4397 23.1909 5.77412 23.1909 6.12282C23.1909 6.47152 23.0524 6.80594 22.8058 7.05251L15.8594 14L22.8036 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Close only, with shadow -->
+    <section class="variant-card">
+      <p class="variant-label">close · shadow</p>
+      <div class="action-footer action-footer--shadow">
+        <div class="footer-container">
+          <div class="footer-content footer-content--close-only">
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8035 20.9464C23.0501 21.193 23.1886 21.5274 23.1886 21.876C23.1886 22.2247 23.0501 22.5592 22.8035 22.8058C22.557 23.0524 22.2226 23.1909 21.8739 23.1909C21.5252 23.1909 21.1907 23.0524 20.9442 22.8058L14 15.8594L7.05355 22.8036C6.80698 23.0502 6.47256 23.1887 6.12386 23.1887C5.77516 23.1887 5.44074 23.0502 5.19417 22.8036C4.9476 22.557 4.80908 22.2226 4.80908 21.8739C4.80908 21.5252 4.9476 21.1908 5.19417 20.9442L12.1406 14L5.19636 7.0536C4.94979 6.80703 4.81127 6.47262 4.81127 6.12391C4.81127 5.77521 4.94979 5.4408 5.19636 5.19423C5.44293 4.94766 5.77735 4.80914 6.12605 4.80914C6.47475 4.80914 6.80917 4.94766 7.05573 5.19423L14 12.1406L20.9464 5.19313C21.1929 4.94656 21.5273 4.80804 21.876 4.80804C22.2247 4.80804 22.5592 4.94656 22.8057 5.19313C23.0523 5.4397 23.1908 5.77412 23.1908 6.12282C23.1908 6.47152 23.0523 6.80594 22.8057 7.05251L15.8593 14L22.8035 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single + Close, no shadow -->
+    <section class="variant-card">
+      <p class="variant-label">single-close · no shadow</p>
+      <div class="action-footer">
+        <div class="footer-container footer-container--single-close">
+          <div class="footer-content footer-content--single-close">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8036 20.9464C23.0502 21.1929 23.1887 21.5273 23.1887 21.876C23.1887 22.2247 23.0502 22.5592 22.8036 22.8057C22.557 23.0523 22.2226 23.1908 21.8739 23.1908C21.5252 23.1908 21.1908 23.0523 20.9442 22.8057L14 15.8593L7.05361 22.8035C6.80704 23.0501 6.47262 23.1886 6.12392 23.1886C5.77522 23.1886 5.4408 23.0501 5.19423 22.8035C4.94766 22.557 4.80914 22.2226 4.80914 21.8739C4.80914 21.5252 4.94766 21.1907 5.19423 20.9442L12.1406 13.9999L5.19642 7.05354C4.94985 6.80697 4.81133 6.47255 4.81133 6.12385C4.81133 5.77515 4.94985 5.44073 5.19642 5.19417C5.44299 4.9476 5.77741 4.80908 6.12611 4.80908C6.47481 4.80908 6.80923 4.9476 7.05579 5.19417L14 12.1406L20.9464 5.19307C21.193 4.9465 21.5274 4.80798 21.8761 4.80798C22.2248 4.80798 22.5592 4.9465 22.8058 5.19307C23.0524 5.43964 23.1909 5.77406 23.1909 6.12276C23.1909 6.47146 23.0524 6.80588 22.8058 7.05245L15.8594 13.9999L22.8036 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single + Close, with shadow -->
+    <section class="variant-card">
+      <p class="variant-label">single-close · shadow</p>
+      <div class="action-footer action-footer--shadow">
+        <div class="footer-container footer-container--single-close">
+          <div class="footer-content footer-content--single-close">
+            <div class="footer-action">
+              <button class="btn btn-primary">Continue</button>
+            </div>
+            <div class="footer-action footer-action--close">
+              <button class="btn-close" aria-label="Close">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.8035 20.9464C23.0501 21.1929 23.1886 21.5273 23.1886 21.876C23.1886 22.2247 23.0501 22.5592 22.8035 22.8057C22.557 23.0523 22.2226 23.1908 21.8739 23.1908C21.5252 23.1908 21.1907 23.0523 20.9442 22.8057L14 15.8593L7.05355 22.8035C6.80698 23.0501 6.47256 23.1886 6.12386 23.1886C5.77516 23.1886 5.44074 23.0501 5.19417 22.8035C4.9476 22.557 4.80908 22.2226 4.80908 21.8739C4.80908 21.5252 4.9476 21.1907 5.19417 20.9442L12.1406 13.9999L5.19636 7.05354C4.94979 6.80697 4.81127 6.47255 4.81127 6.12385C4.81127 5.77515 4.94979 5.44073 5.19636 5.19417C5.44293 4.9476 5.77735 4.80908 6.12605 4.80908C6.47475 4.80908 6.80917 4.9476 7.05573 5.19417L14 12.1406L20.9464 5.19307C21.1929 4.9465 21.5273 4.80798 21.876 4.80798C22.2247 4.80798 22.5592 4.9465 22.8057 5.19307C23.0524 5.43964 23.1908 5.77406 23.1908 6.12276C23.1908 6.47146 23.0524 6.80588 22.8057 7.05245L15.8593 13.9999L22.8035 20.9464Z" fill="#2760F0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
